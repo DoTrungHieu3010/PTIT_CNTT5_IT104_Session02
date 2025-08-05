@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        greetingWithWeather = (name, weather) => {
+            let greeting = `Hello ${name}!`;
+            switch (weather) {
+                case "sunny":
+                    greeting += "Weather is wonderful sunny today!";
+                    break;
+                case "rainy":
+                    greeting += "Weather is rainy today, bring the umbrella!";
+                    break;
+                case "cloudy":
+                    greeting += "Weather is unable to determine!";
+                    break;
+                default:
+                    console.log("...");
+            }
+            return greeting;
+        }
+        console.log(greetingWithWeather("abc", "sunny"));
+        console.log(greetingWithWeather("abc", "rainy"));
+        console.log(greetingWithWeather("abc", "cloudy"));
+    </script>
+</body>
+</html>

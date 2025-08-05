@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        sum = (a) => {
+            let total = 0;
+            for (let i of arr){
+                if (i % 2 === 0) {
+                   total += i; 
+                }
+            }
+            return total;
+        }
+        let n;
+        let arr = [];
+        n = prompt("Enter the number of elements in the array: ");
+        for (let i = 0; i < n; i++) {
+            arr[i] = +prompt(`Enter element: `);
+        }
+        console.log(`The sum of even numbers in the array is: ${sum(arr)}`);
+    </script>
+</body>
+</html>

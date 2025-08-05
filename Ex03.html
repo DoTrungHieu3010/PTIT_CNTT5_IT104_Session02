@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        typeConsole = (type) => {
+            switch(type){
+                case "log":
+                    console.log("This is type: Log");
+                    break;
+                case "warn":
+                    console.warn("This is type: warn");
+                    break;
+                case "error":
+                    console.error("This is type: error");
+                    break;
+                default:
+                    console.log("This is type: Log");
+                    break;
+            }
+        }
+        typeConsole("log");
+        typeConsole("warn");
+        typeConsole("error");
+        typeConsole();
+    </script>
+</body>
+</html>
